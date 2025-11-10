@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+
+<h1>ADD STUDENT</h1>
+<form action="StudentAddServlet" method="get">
+ID : <input type="text" name="id"> <br>
+NAME: <input type="text" name="name"> <br>
+Marks: <input type="text" name="marks"> <br>
+<input type="submit" value="SAVE">
+</form>
+
+<h1>DELETE STUDNET</h1>
+<form action="StudentDeleteServlet" method="get">
+Id: <input type="text" name= "id" > <br>
+<input type="submit" value= "SAVE">
+
+</form>
+<hr>
+
+<h1>UPDATE STUDNET</h1>
+<form action="StudentUpdateServlet" method="get">
+Id: <input type="text" name= "id" > <br>
+Name : <input type="text" name="name" > <br>
+Marks : <input type ="text" name="marks"> <br>
+<input type="submit" value= "UPDATE">
+
+</form>
+<hr>
+
+<h1>
+<a href="StudentReadServlet">SHOW ALL</a>
+</h1>
+
+
+</body>
+</html>
